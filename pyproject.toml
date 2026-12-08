@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "copyguard"
+version = "0.1.0"
+description = "Lint social media copy (captions, video scripts, bios) for risky health claims, banned terms, unhedged prices and AI-looking dashes."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "Vitor Baggio" }]
+keywords = ["lint", "copywriting", "social-media", "content-moderation", "ai-content"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Environment :: Console",
+  "Topic :: Text Processing :: Linguistic",
+]
+
+[project.scripts]
+copyguard = "copyguard.cli:main"
+
+[tool.setuptools]
+packages = ["copyguard"]
